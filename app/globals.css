@@ -1,0 +1,216 @@
+:root {
+  color-scheme: light;
+  --bg: #f7fafc;
+  --card: #ffffff;
+  --text: #0f172a;
+  --muted: #475569;
+  --border: #dbe4ee;
+  --primary: #0f766e;
+  --primary-contrast: #ecfeff;
+  --error: #b91c1c;
+  --ok: #166534;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Manrope", "Segoe UI", sans-serif;
+  background:
+    radial-gradient(circle at top left, #ccfbf1 0%, transparent 40%),
+    radial-gradient(circle at bottom right, #dbeafe 0%, transparent 40%),
+    var(--bg);
+  color: var(--text);
+}
+
+main {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 28px 16px 72px;
+}
+
+h1 {
+  margin: 0 0 10px;
+  font-size: clamp(1.9rem, 5vw, 2.8rem);
+}
+
+h2 {
+  font-size: 1.05rem;
+  margin: 0;
+}
+
+p {
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 18px;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.06);
+}
+
+.stack {
+  display: grid;
+  gap: 16px;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+button,
+input[type='file']::file-selector-button {
+  border: 0;
+  border-radius: 999px;
+  padding: 10px 16px;
+  background: var(--primary);
+  color: var(--primary-contrast);
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button[disabled] {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+button.secondary {
+  background: #0f172a;
+}
+
+label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+input[type='file'] {
+  width: 100%;
+  padding: 14px;
+  border-radius: 14px;
+  border: 1px dashed #9fb0c5;
+  background: #f8fafc;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  padding: 6px 10px;
+  font-size: 0.82rem;
+  color: #334155;
+  background: #f8fafc;
+}
+
+.error {
+  color: var(--error);
+  font-weight: 700;
+}
+
+.ok {
+  color: var(--ok);
+  font-weight: 700;
+}
+
+.score {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: #065f46;
+}
+
+.words {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 8px;
+}
+
+.words li {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: #fbfdff;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.transcript {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.token {
+  padding: 6px 8px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: #f8fafc;
+  font-size: 0.92rem;
+}
+
+.token.neutral {
+  color: #1e293b;
+}
+
+.token.mispronunciation {
+  background: #fee2e2;
+  color: #991b1b;
+  border-color: #fecaca;
+}
+
+.token.omission {
+  background: #ffedd5;
+  color: #9a3412;
+  border-color: #fed7aa;
+}
+
+.token.insertion {
+  background: #fef3c7;
+  color: #92400e;
+  border-color: #fde68a;
+}
+
+.token.unclear {
+  background: #e0e7ff;
+  color: #3730a3;
+  border-color: #c7d2fe;
+}
+
+.tag {
+  border-radius: 8px;
+  padding: 3px 8px;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.tag.mispronunciation {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.tag.omission {
+  background: #ffedd5;
+  color: #9a3412;
+}
+
+.tag.insertion {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.tag.unclear {
+  background: #e0e7ff;
+  color: #3730a3;
+}
